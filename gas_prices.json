@@ -22411,5 +22411,70 @@
         "date": "2026-11-30T20:47:12.477809"
       }
     }
+  },
+  "2026-12-02": {
+    "region": "\u00cele-de-France",
+    "brands": {
+      "Leclerc": {
+        "gazole_moy": 1.994,
+        "sp95_moy": 1.94,
+        "stations_count": 48,
+        "date": "2026-12-02T05:22:10.383828"
+      },
+      "Total": {
+        "gazole_moy": 2.056,
+        "sp95_moy": 1.969,
+        "stations_count": 273,
+        "date": "2026-12-02T05:22:10.383843"
+      },
+      "Avia": {
+        "gazole_moy": 2.211,
+        "sp95_moy": 2.069,
+        "stations_count": 23,
+        "date": "2026-12-02T05:22:10.383847"
+      },
+      "Autre": {
+        "gazole_moy": 2.07,
+        "sp95_moy": 1.99,
+        "stations_count": 116,
+        "date": "2026-12-02T05:22:10.383852"
+      },
+      "Intermarch\u00e9": {
+        "gazole_moy": 2.007,
+        "sp95_moy": 1.957,
+        "stations_count": 58,
+        "date": "2026-12-02T05:22:10.383857"
+      },
+      "Esso": {
+        "gazole_moy": 2.115,
+        "sp95_moy": 2.119,
+        "stations_count": 171,
+        "date": "2026-12-02T05:22:10.383863"
+      },
+      "Auchan": {
+        "gazole_moy": 1.976,
+        "sp95_moy": 1.91,
+        "stations_count": 16,
+        "date": "2026-12-02T05:22:10.383866"
+      },
+      "Carrefour": {
+        "gazole_moy": 2.024,
+        "sp95_moy": 1.944,
+        "stations_count": 75,
+        "date": "2026-12-02T05:22:10.383869"
+      },
+      "Syst\u00e8me U": {
+        "gazole_moy": 1.99,
+        "sp95_moy": 1.934,
+        "stations_count": 14,
+        "date": "2026-12-02T05:22:10.383872"
+      },
+      "Shell": {
+        "gazole_moy": 2.287,
+        "sp95_moy": null,
+        "stations_count": 3,
+        "date": "2026-12-02T05:22:10.383874"
+      }
+    }
   }
 }
