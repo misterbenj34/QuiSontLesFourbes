@@ -23196,64 +23196,64 @@
     "region": "\u00cele-de-France",
     "brands": {
       "Leclerc": {
-        "gazole_moy": 1.901,
-        "sp95_moy": 1.922,
+        "gazole_moy": 1.897,
+        "sp95_moy": 1.92,
         "stations_count": 48,
-        "date": "2026-12-16T03:26:11.671998"
+        "date": "2026-12-16T18:38:02.606182"
       },
       "Total": {
-        "gazole_moy": 1.985,
-        "sp95_moy": 1.974,
-        "stations_count": 271,
-        "date": "2026-12-16T03:26:11.672016"
+        "gazole_moy": 1.98,
+        "sp95_moy": 1.972,
+        "stations_count": 278,
+        "date": "2026-12-16T18:38:02.606200"
       },
       "Avia": {
         "gazole_moy": 2.177,
         "sp95_moy": 2.069,
         "stations_count": 23,
-        "date": "2026-12-16T03:26:11.672019"
+        "date": "2026-12-16T18:38:02.606204"
       },
       "Autre": {
-        "gazole_moy": 2.005,
-        "sp95_moy": 1.961,
+        "gazole_moy": 1.998,
+        "sp95_moy": 1.958,
         "stations_count": 117,
-        "date": "2026-12-16T03:26:11.672024"
+        "date": "2026-12-16T18:38:02.606212"
       },
       "Intermarch\u00e9": {
-        "gazole_moy": 1.893,
-        "sp95_moy": 1.925,
+        "gazole_moy": 1.879,
+        "sp95_moy": 1.916,
         "stations_count": 58,
-        "date": "2026-12-16T03:26:11.672027"
+        "date": "2026-12-16T18:38:02.606215"
       },
       "Esso": {
-        "gazole_moy": 2.117,
+        "gazole_moy": 2.112,
         "sp95_moy": 2.064,
-        "stations_count": 172,
-        "date": "2026-12-16T03:26:11.672032"
+        "stations_count": 171,
+        "date": "2026-12-16T18:38:02.606221"
       },
       "Auchan": {
-        "gazole_moy": 1.942,
-        "sp95_moy": 1.918,
+        "gazole_moy": 1.931,
+        "sp95_moy": 1.914,
         "stations_count": 16,
-        "date": "2026-12-16T03:26:11.672035"
+        "date": "2026-12-16T18:38:02.606225"
       },
       "Carrefour": {
-        "gazole_moy": 1.946,
-        "sp95_moy": 1.937,
+        "gazole_moy": 1.935,
+        "sp95_moy": 1.93,
         "stations_count": 75,
-        "date": "2026-12-16T03:26:11.672039"
+        "date": "2026-12-16T18:38:02.606230"
       },
       "Syst\u00e8me U": {
-        "gazole_moy": 1.926,
-        "sp95_moy": 1.94,
+        "gazole_moy": 1.916,
+        "sp95_moy": 1.928,
         "stations_count": 13,
-        "date": "2026-12-16T03:26:11.672041"
+        "date": "2026-12-16T18:38:02.606233"
       },
       "Shell": {
-        "gazole_moy": 2.205,
+        "gazole_moy": 2.196,
         "sp95_moy": null,
         "stations_count": 3,
-        "date": "2026-12-16T03:26:11.672043"
+        "date": "2026-12-16T18:38:02.606235"
       }
     }
   }
